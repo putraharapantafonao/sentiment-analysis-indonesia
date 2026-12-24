@@ -1,0 +1,10 @@
+komentar,sentimen,cleaning,tokenizing,stopword_removal,stemming
+Produk ini sangat bagus,positif,produk ini sangat bagus,"['produk', 'ini', 'sangat', 'bagus']","['produk', 'sangat', 'bagus']",produk sangat bagus
+Pelayanan sangat memuaskan,positif,pelayanan sangat memuaskan,"['pelayanan', 'sangat', 'memuaskan']","['pelayanan', 'sangat', 'memuaskan']",layan sangat muas
+Barang datang dalam kondisi rusak,negatif,barang datang dalam kondisi rusak,"['barang', 'datang', 'dalam', 'kondisi', 'rusak']","['barang', 'datang', 'kondisi', 'rusak']",barang datang kondisi rusak
+Aplikasi sering mengalami error,negatif,aplikasi sering mengalami error,"['aplikasi', 'sering', 'mengalami', 'error']","['aplikasi', 'sering', 'mengalami', 'error']",aplikasi sering alami error
+Barang sudah saya terima,netral,barang sudah saya terima,"['barang', 'sudah', 'saya', 'terima']","['barang', 'terima']",barang terima
+Produk sesuai deskripsi,netral,produk sesuai deskripsi,"['produk', 'sesuai', 'deskripsi']","['produk', 'sesuai', 'deskripsi']",produk sesuai deskripsi
+Kualitas produk sangat baik,positif,kualitas produk sangat baik,"['kualitas', 'produk', 'sangat', 'baik']","['kualitas', 'produk', 'sangat', 'baik']",kualitas produk sangat baik
+Pengiriman sangat mengecewakan,negatif,pengiriman sangat mengecewakan,"['pengiriman', 'sangat', 'mengecewakan']","['pengiriman', 'sangat', 'mengecewakan']",kirim sangat kecewa
+Pesanan sudah sampai,netral,pesanan sudah sampai,"['pesanan', 'sudah', 'sampai']",['pesanan'],pesan
